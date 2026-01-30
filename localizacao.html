@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="br">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Página Inicial - Marcação de Consultas</title>
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, Helvetica, sans-serif;
+            background: linear-gradient(135deg, #e3f2fd, #bbdefb);
+            color: #333;
+        }
+
+        header {
+            background-color: #2a8fe2;
+            color: #fff;
+            padding: 30px 20px;
+            text-align: center;
+        }
+
+        header h1 {
+            margin: 0;
+            font-size: 2.2rem;
+        }
+
+        header p {
+            margin-top: 10px;
+            font-size: 1.1rem;
+        }
+
+        main {
+            padding: 40px 20px;
+            max-width: 1100px;
+            margin: auto;
+        }
+
+        .intro {
+            text-align: center;
+            margin-bottom: 40px;
+        }
+
+        .cards {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 30px;
+        }
+
+        .card {
+            background-color: #ffffff;
+            border-radius: 16px;
+            padding: 30px;
+            box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+            text-align: center;
+
+        }
+
+        .card h2 {
+            color: #2a8fe2;
+            margin-bottom: 15px;
+        }
+
+        .card p {
+            margin-bottom: 25px;
+            font-size: 1rem;
+            text-align: justify;
+        }
+
+        .card button {
+            background-color: #2a8fe2;
+            color: #fff;
+            border: none;
+            border-radius: 8px;
+            padding: 12px 24px;
+            font-size: 1rem;
+            cursor: pointer;
+            transition: background-color 0.3s ease;
+        }
+
+
+
+        footer {
+            margin-top: 50px;
+            padding: 20px;
+            text-align: center;
+            background-color: #ede9fe;
+            font-size: 0.9rem;
+            color: #555;
+        }
+    </style>
+
+</head>
+
+<body>
+    <header>
+        <h1>Sistema de Avisos!!</h1>
+    </header>
+
+    <main>
+        <section class="intro">
+            <h2>Fique sabendo de todos os nossos avisos</h2>
+            <p>Aqui você verá todos os nossos avisos refentes ao nosso site, para saber de todas as nossas informações
+            </p>
+
+            <section class="cards">
+                <div class="card">
+                    <h2>Aviso de transporte</h2>
+                    <p>Informamos que no dia 05/02/2026 não haverá transporte da Secretaria para a UBS, em razão de
+                        manutenção
+                        no veículo.
+                        A medida é necessária para garantir a segurança e o bom funcionamento do transporte.
+                        Contamos com a compreensão de todos.</p>
+                </div>
+
+                <div class="card">
+                    <h2>Aviso de Fechamento</h2>
+                    <p>Informamos que, devido a um imprevisto, não será possível manter as atividades conforme o
+                        previsto. As providências necessárias já estão sendo tomadas.
+                        Agradecemos a compreensão.</p>
+                </div>
+            </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 - Sistema de Avisos</p>
+    </footer>
+
+</body>
+
+</html>
